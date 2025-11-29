@@ -1,0 +1,54 @@
+2025-11-25 18:20:01,528 - INFO - Read 20 raw findings from scan history
+2025-11-25 18:20:01,529 - INFO - Normalized 20 findings
+2025-11-25 18:20:01,529 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 14:30:20,506 - INFO - Read 35 raw findings from scan history
+2025-11-26 14:30:20,507 - INFO - Normalized 35 findings
+2025-11-26 14:30:20,507 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 14:39:46,775 - INFO - Read 35 raw findings from scan history
+2025-11-26 14:39:46,776 - INFO - Normalized 35 findings
+2025-11-26 14:39:46,777 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 14:42:44,832 - INFO - Read 35 raw findings from scan history
+2025-11-26 14:42:44,833 - INFO - Normalized 35 findings
+2025-11-26 14:42:44,834 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 14:43:01,410 - INFO - Read 35 raw findings from scan history
+2025-11-26 14:43:01,411 - INFO - Normalized 35 findings
+2025-11-26 14:43:01,412 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 15:50:00,797 - INFO - Read 8 findings from the latest scan history block
+2025-11-26 15:50:00,798 - INFO - Normalized 8 findings
+2025-11-26 15:50:00,798 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 15:50:08,693 - INFO - Read 8 findings from the latest scan history block
+2025-11-26 15:50:08,693 - INFO - Normalized 8 findings
+2025-11-26 15:50:08,694 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 15:51:47,118 - INFO - Read 8 findings from the latest scan history block
+2025-11-26 15:51:47,118 - INFO - Normalized 8 findings
+2025-11-26 15:51:47,118 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-26 15:52:12,003 - INFO - Read 8 findings from the latest scan history block
+2025-11-26 15:52:12,003 - INFO - Normalized 8 findings
+2025-11-26 15:52:12,004 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-27 13:11:54,042 - INFO - Read 13 findings from the latest scan history block
+2025-11-27 13:11:54,043 - INFO - Normalized 13 findings
+2025-11-27 13:11:54,043 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-27 17:47:13,158 - INFO - Read 8 findings from the latest scan history block
+2025-11-27 17:47:13,160 - INFO - Normalized 8 findings
+2025-11-27 17:47:13,161 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-27 18:06:09,773 - INFO - Read 11 findings from the latest scan history block
+2025-11-27 18:06:09,773 - INFO - Normalized 11 findings
+2025-11-27 18:06:09,774 - INFO - Normalized findings saved to D:\devsecure\DevSecure360\backend\app\agent\normalized_findings.json
+2025-11-28 10:05:11,735 - INFO - Read 2 findings from the latest scan history block
+2025-11-28 10:05:11,735 - INFO - Normalized 2 findings
+2025-11-28 21:06:42,539 - INFO - Read 8 findings from the latest scan history block
+2025-11-28 21:06:42,539 - INFO - Normalized 8 findings
+2025-11-29 08:57:07,031 - INFO - Read 1 findings from the latest scan history block
+2025-11-29 08:57:07,038 - WARNING - Skipping incomplete finding: {'tool': 'owasp_zap', 'resource': 'https://connectiv-school.lovable.app/BitKeeper', 'issue': 'Hidden File Found', 'severity': 'Medium', 'confidence': 'Low', 'description': 'A sensitive file was identified as accessible or available. This may leak administrative, configuration, or credential information which can be leveraged by a malicious individual to further attack the system or conduct social engineering efforts.', 'cweid': '538', 'reference': 'https://blog.hboeck.de/archives/892-Introducing-Snallygaster-a-Tool-to-Scan-for-Secrets-on-Web-Servers.html', 'evidence': 'HTTP/1.1 200 OK'}
+2025-11-29 08:57:07,038 - INFO - Normalized 0 findings
+2025-11-29 08:57:34,353 - INFO - Read 1 findings from the latest scan history block
+2025-11-29 08:57:34,353 - WARNING - Skipping incomplete finding: {'tool': 'owasp_zap', 'resource': 'https://connectiv-school.lovable.app/BitKeeper', 'issue': 'Hidden File Found', 'severity': 'Medium', 'confidence': 'Low', 'description': 'A sensitive file was identified as accessible or available. This may leak administrative, configuration, or credential information which can be leveraged by a malicious individual to further attack the system or conduct social engineering efforts.', 'cweid': '538', 'reference': 'https://blog.hboeck.de/archives/892-Introducing-Snallygaster-a-Tool-to-Scan-for-Secrets-on-Web-Servers.html', 'evidence': 'HTTP/1.1 200 OK'}
+2025-11-29 08:57:34,354 - INFO - Normalized 0 findings
+2025-11-29 09:01:00,699 - INFO - Read 7 findings from the latest scan history block
+2025-11-29 09:01:00,699 - INFO - Normalized 7 findings
+2025-11-29 12:48:21,352 - INFO - Read 11 findings from the latest scan history block
+2025-11-29 12:48:21,352 - INFO - Normalized 11 findings
+2025-11-29 13:45:50,416 - INFO - Read 8 findings from the latest scan history block
+2025-11-29 13:45:50,417 - INFO - Normalized 8 findings
+2025-11-29 13:47:19,729 - INFO - Read 2 findings from the latest scan history block
+2025-11-29 13:47:19,730 - INFO - Normalized 2 findings

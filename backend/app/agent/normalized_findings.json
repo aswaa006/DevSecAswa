@@ -1,0 +1,20 @@
+[
+  {
+    "id": "62616e6469743a433a2f55736572732f4153574154482f417070446174612f4c6f63616c2f54656d702f746d706a78626c7931316e2f75706c6f616465642f76756c76756c2e70793a353a436f6e736964657220706f737369626c6520736563757269747920696d706c69636174696f6e73206173736f6369617465642077697468207468652073756270726f63657373206d6f64756c652e",
+    "tool": "bandit",
+    "severity": "Low",
+    "file_path": "C:/Users/ASWATH/AppData/Local/Temp/tmpjxbly11n/uploaded/vulvul.py",
+    "start_line": 5,
+    "end_line": 5,
+    "snippet": "Consider possible security implications associated with the subprocess module."
+  },
+  {
+    "id": "62616e6469743a433a2f55736572732f4153574154482f417070446174612f4c6f63616c2f54656d702f746d706a78626c7931316e2f75706c6f616465642f76756c76756c2e70793a32393a5374617274696e6720612070726f6365737320776974682061207368656c6c2c20706f737369626c6520696e6a656374696f6e2064657465637465642c2073656375726974792069737375652e",
+    "tool": "bandit",
+    "severity": "High",
+    "file_path": "C:/Users/ASWATH/AppData/Local/Temp/tmpjxbly11n/uploaded/vulvul.py",
+    "start_line": 29,
+    "end_line": 29,
+    "snippet": "Starting a process with a shell, possible injection detected, security issue."
+  }
+]
